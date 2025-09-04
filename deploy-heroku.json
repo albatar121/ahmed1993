@@ -1,0 +1,23 @@
+{
+  "name": "ahmed-x-temp-mail",
+  "description": "AHMED x Temp Mail - موقع بريد مؤقت متقدم",
+  "repository": "https://github.com/yourusername/ahmed-x-temp-mail",
+  "logo": "https://yourdomain.com/logo.png",
+  "keywords": ["temp-mail", "disposable-email", "node", "express"],
+  "image": "heroku/nodejs",
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production",
+    "PORT": "3000"
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "free"
+    }
+  }
+} 

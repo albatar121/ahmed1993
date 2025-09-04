@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# السماح بفهرسة جميع الصفحات
+Disallow: 
+
+# خريطة الموقع
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# تأخير الزحف
+Crawl-delay: 1 

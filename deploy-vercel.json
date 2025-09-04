@@ -1,0 +1,23 @@
+{
+  "version": 2,
+  "name": "ahmed-x-temp-mail",
+  "builds": [
+    {
+      "src": "server-advanced.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/server-advanced.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1"
+    }
+  ],
+  "env": {
+    "NODE_ENV": "production"
+  }
+} 

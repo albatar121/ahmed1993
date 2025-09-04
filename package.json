@@ -1,0 +1,51 @@
+{
+    "name": "ahmed-x-temp-mail",
+    "version": "1.0.0",
+    "description": "موقع متطور لإنشاء بريد إلكتروني مؤقت مع تأثيرات بصرية جميلة",
+    "main": "index.html",
+    "scripts": {
+        "start": "node server-advanced.js",
+        "dev": "nodemon server-advanced.js",
+        "build": "echo 'No build step required for static site'",
+        "test": "echo 'No tests specified'",
+        "lint": "echo 'No linting configured'"
+    },
+    "keywords": [
+        "temp-mail",
+        "disposable-email",
+        "email-generator",
+        "arabic",
+        "web-app",
+        "pwa"
+    ],
+    "author": "AHMED x",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/yourusername/ahmed-x-temp-mail.git"
+    },
+    "bugs": {
+        "url": "https://github.com/yourusername/ahmed-x-temp-mail/issues"
+    },
+    "homepage": "https://yourdomain.com",
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    },
+    "dependencies": {
+        "cors": "^2.8.5",
+        "express": "^4.18.2",
+        "express-rate-limit": "^6.10.0",
+        "helmet": "^7.0.0",
+        "node-fetch": "^2.7.0",
+        "nodemailer": "^6.9.4",
+        "uuid": "^9.0.0"
+    },
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead"
+    ]
+}
